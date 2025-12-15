@@ -17,6 +17,16 @@ Note: The linked paper refers to v1.0. The v2.0 addendum with empirical validati
 
 ---
 
+## Reference Implementation
+
+A Python reference implementation of the DREAM architecture is available at:
+
+[Official Reference Implementation Repository](https://github.com/MatheusPereiraSilva/dream-framework)
+
+This repository contains the theoretical and architectural specification.
+
+---
+
 ## 📌 Overview
 
 DREAM proposes a scalable, adaptive, user‑oriented memory architecture built on four pillars:
@@ -203,5 +213,6 @@ Ideas for new adapters, enhancements to ARM, or improved retrieval strategies ar
 
 ## 📜 License
 Creative Commons Attribution 4.0 International
+
 
 
