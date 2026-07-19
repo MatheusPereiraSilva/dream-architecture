@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "DREAM v3 — Dynamic Retention Episodic Architecture for Memory: Governed Memory through the Separation of Retention and Influence",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "DREAM — Dynamic Retention Episodic Architecture for Memory — v3 is a model-independent architecture and reference implementation for governed episodic memory. It separates memory retention from query-conditioned memory influence and introduces auditable meta-memory, a state-aware Hygiene Gate, contradiction handling, provenance lineage, recalibration, governed context construction, and immutable decision traces. The release contains the paper, architecture specification, contracts, reference implementation, interactive governance playground, synthetic benchmark, ablation study, and reproducibility materials. Reported results are controlled synthetic architecture-level evidence and are not claims of real-world generalization.",
+    "creators": [
+      {
+        "name": "Pereira da Silva, Matheus"
+      }
+    ],
+    "version": "3.0.0-rc.4",
+    "publication_date": "2026-07-19",
+    "keywords": [
+      "persistent AI memory",
+      "episodic memory",
+      "memory governance",
+      "provenance lineage",
+      "contradiction handling",
+      "semantic drift",
+      "retrieval-augmented generation",
+      "epistemic stability",
+      "AI agents"
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://zenodo.org/records/18224436",
+        "relation": "isNewVersionOf",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Dual licensing applies by artifact scope: source code is licensed under Apache License 2.0; the paper, documentation, diagrams, and synthetic dataset are licensed under Creative Commons Attribution 4.0 International. See LICENSE_SCOPE.md. Patrick Morrison is acknowledged in the paper for conceptual discussions; his restrictively licensed prototype is not included and was not used as the codebase."
+  }
+}

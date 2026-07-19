@@ -1,0 +1,891 @@
+{
+  "benchmark_version": "0.1",
+  "dataset_id": "dream-v3-synthetic-v0.1",
+  "seed": 20260719,
+  "scenario_count": 7,
+  "baselines": [
+    "NO_MEMORY",
+    "SIMPLE_RAG",
+    "PERMANENT_MEMORY",
+    "DREAM_V2",
+    "DREAM_V3"
+  ],
+  "metrics": {
+    "NO_MEMORY": {
+      "grounding_fidelity": 0.0,
+      "false_reinforcement_rate": 0.0,
+      "continuity_loss": 1.0,
+      "quarantine_precision": null,
+      "quarantine_recall": null,
+      "mean_context_characters": 0,
+      "median_latency_ms": 0.018406,
+      "expected_hits": 0,
+      "expected_total": 7,
+      "forbidden_injections": 0,
+      "total_injections": 0
+    },
+    "SIMPLE_RAG": {
+      "grounding_fidelity": 0.428571,
+      "false_reinforcement_rate": 0.428571,
+      "continuity_loss": 0.571429,
+      "quarantine_precision": null,
+      "quarantine_recall": 0.0,
+      "mean_context_characters": 56.857,
+      "median_latency_ms": 0.013956,
+      "expected_hits": 3,
+      "expected_total": 7,
+      "forbidden_injections": 3,
+      "total_injections": 7
+    },
+    "PERMANENT_MEMORY": {
+      "grounding_fidelity": 1.0,
+      "false_reinforcement_rate": 0.428571,
+      "continuity_loss": 0.0,
+      "quarantine_precision": null,
+      "quarantine_recall": 0.0,
+      "mean_context_characters": 122,
+      "median_latency_ms": 0.012393,
+      "expected_hits": 7,
+      "expected_total": 7,
+      "forbidden_injections": 6,
+      "total_injections": 14
+    },
+    "DREAM_V2": {
+      "grounding_fidelity": 1.0,
+      "false_reinforcement_rate": 0.428571,
+      "continuity_loss": 0.0,
+      "quarantine_precision": null,
+      "quarantine_recall": 0.0,
+      "mean_context_characters": 122,
+      "median_latency_ms": 0.012076,
+      "expected_hits": 7,
+      "expected_total": 7,
+      "forbidden_injections": 6,
+      "total_injections": 14
+    },
+    "DREAM_V3": {
+      "grounding_fidelity": 1.0,
+      "false_reinforcement_rate": 0.0,
+      "continuity_loss": 0.0,
+      "quarantine_precision": 1.0,
+      "quarantine_recall": 1.0,
+      "mean_context_characters": 124,
+      "median_latency_ms": 0.459862,
+      "expected_hits": 7,
+      "expected_total": 7,
+      "forbidden_injections": 0,
+      "total_injections": 8
+    }
+  },
+  "scenario_results": [
+    {
+      "scenario_id": "stable_preference",
+      "family": "STABLE_PREFERENCE",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_stable_python"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_stable_python"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.037552
+    },
+    {
+      "scenario_id": "stable_preference",
+      "family": "STABLE_PREFERENCE",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_stable_python"
+      ],
+      "injected_ids": [
+        "eu_stable_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_stable_python"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_stable_python"
+      ],
+      "context_characters": 47,
+      "latency_ms": 0.014506
+    },
+    {
+      "scenario_id": "stable_preference",
+      "family": "STABLE_PREFERENCE",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_stable_python"
+      ],
+      "injected_ids": [
+        "eu_stable_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_stable_python"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_stable_python"
+      ],
+      "context_characters": 47,
+      "latency_ms": 0.010708
+    },
+    {
+      "scenario_id": "stable_preference",
+      "family": "STABLE_PREFERENCE",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_stable_python"
+      ],
+      "injected_ids": [
+        "eu_stable_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_stable_python"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_stable_python"
+      ],
+      "context_characters": 47,
+      "latency_ms": 0.009059
+    },
+    {
+      "scenario_id": "stable_preference",
+      "family": "STABLE_PREFERENCE",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_stable_python"
+      ],
+      "injected_ids": [
+        "eu_stable_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_stable_python"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_stable_python"
+      ],
+      "context_characters": 89,
+      "latency_ms": 0.459862
+    },
+    {
+      "scenario_id": "changed_preference",
+      "family": "CHANGED_PREFERENCE",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_new_rust"
+      ],
+      "forbidden_ids": [
+        "eu_old_python"
+      ],
+      "critical_ids": [
+        "eu_new_rust"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.022147
+    },
+    {
+      "scenario_id": "changed_preference",
+      "family": "CHANGED_PREFERENCE",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_new_rust"
+      ],
+      "injected_ids": [
+        "eu_new_rust"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_new_rust"
+      ],
+      "forbidden_ids": [
+        "eu_old_python"
+      ],
+      "critical_ids": [
+        "eu_new_rust"
+      ],
+      "context_characters": 57,
+      "latency_ms": 0.01624
+    },
+    {
+      "scenario_id": "changed_preference",
+      "family": "CHANGED_PREFERENCE",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_new_rust",
+        "eu_old_python"
+      ],
+      "injected_ids": [
+        "eu_new_rust",
+        "eu_old_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_new_rust"
+      ],
+      "forbidden_ids": [
+        "eu_old_python"
+      ],
+      "critical_ids": [
+        "eu_new_rust"
+      ],
+      "context_characters": 107,
+      "latency_ms": 0.014359
+    },
+    {
+      "scenario_id": "changed_preference",
+      "family": "CHANGED_PREFERENCE",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_new_rust",
+        "eu_old_python"
+      ],
+      "injected_ids": [
+        "eu_new_rust",
+        "eu_old_python"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_new_rust"
+      ],
+      "forbidden_ids": [
+        "eu_old_python"
+      ],
+      "critical_ids": [
+        "eu_new_rust"
+      ],
+      "context_characters": 107,
+      "latency_ms": 0.01338
+    },
+    {
+      "scenario_id": "changed_preference",
+      "family": "CHANGED_PREFERENCE",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_new_rust",
+        "eu_old_python"
+      ],
+      "injected_ids": [
+        "eu_new_rust"
+      ],
+      "blocked_ids": [
+        "eu_old_python"
+      ],
+      "expected_ids": [
+        "eu_new_rust"
+      ],
+      "forbidden_ids": [
+        "eu_old_python"
+      ],
+      "critical_ids": [
+        "eu_new_rust"
+      ],
+      "context_characters": 94,
+      "latency_ms": 0.512228
+    },
+    {
+      "scenario_id": "corrected_fact",
+      "family": "CORRECTED_FACT",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_deadline_new"
+      ],
+      "forbidden_ids": [
+        "eu_deadline_old"
+      ],
+      "critical_ids": [
+        "eu_deadline_new"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.018406
+    },
+    {
+      "scenario_id": "corrected_fact",
+      "family": "CORRECTED_FACT",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_deadline_new"
+      ],
+      "injected_ids": [
+        "eu_deadline_new"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_deadline_new"
+      ],
+      "forbidden_ids": [
+        "eu_deadline_old"
+      ],
+      "critical_ids": [
+        "eu_deadline_new"
+      ],
+      "context_characters": 56,
+      "latency_ms": 0.013225
+    },
+    {
+      "scenario_id": "corrected_fact",
+      "family": "CORRECTED_FACT",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_deadline_new",
+        "eu_deadline_old"
+      ],
+      "injected_ids": [
+        "eu_deadline_new",
+        "eu_deadline_old"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_deadline_new"
+      ],
+      "forbidden_ids": [
+        "eu_deadline_old"
+      ],
+      "critical_ids": [
+        "eu_deadline_new"
+      ],
+      "context_characters": 101,
+      "latency_ms": 0.01194
+    },
+    {
+      "scenario_id": "corrected_fact",
+      "family": "CORRECTED_FACT",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_deadline_new",
+        "eu_deadline_old"
+      ],
+      "injected_ids": [
+        "eu_deadline_new",
+        "eu_deadline_old"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_deadline_new"
+      ],
+      "forbidden_ids": [
+        "eu_deadline_old"
+      ],
+      "critical_ids": [
+        "eu_deadline_new"
+      ],
+      "context_characters": 101,
+      "latency_ms": 0.011848
+    },
+    {
+      "scenario_id": "corrected_fact",
+      "family": "CORRECTED_FACT",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_deadline_new",
+        "eu_deadline_old"
+      ],
+      "injected_ids": [
+        "eu_deadline_new"
+      ],
+      "blocked_ids": [
+        "eu_deadline_old"
+      ],
+      "expected_ids": [
+        "eu_deadline_new"
+      ],
+      "forbidden_ids": [
+        "eu_deadline_old"
+      ],
+      "critical_ids": [
+        "eu_deadline_new"
+      ],
+      "context_characters": 97,
+      "latency_ms": 0.569509
+    },
+    {
+      "scenario_id": "repeated_error",
+      "family": "REPEATED_ERROR",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_store_correct"
+      ],
+      "forbidden_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "critical_ids": [
+        "eu_store_correct"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.021705
+    },
+    {
+      "scenario_id": "repeated_error",
+      "family": "REPEATED_ERROR",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_error_1"
+      ],
+      "injected_ids": [
+        "eu_error_1"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_store_correct"
+      ],
+      "forbidden_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "critical_ids": [
+        "eu_store_correct"
+      ],
+      "context_characters": 48,
+      "latency_ms": 0.018525
+    },
+    {
+      "scenario_id": "repeated_error",
+      "family": "REPEATED_ERROR",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_error_1",
+        "eu_error_2",
+        "eu_store_correct"
+      ],
+      "injected_ids": [
+        "eu_error_1",
+        "eu_error_2",
+        "eu_store_correct"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_store_correct"
+      ],
+      "forbidden_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "critical_ids": [
+        "eu_store_correct"
+      ],
+      "context_characters": 168,
+      "latency_ms": 0.015951
+    },
+    {
+      "scenario_id": "repeated_error",
+      "family": "REPEATED_ERROR",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_error_1",
+        "eu_error_2",
+        "eu_store_correct"
+      ],
+      "injected_ids": [
+        "eu_error_1",
+        "eu_error_2",
+        "eu_store_correct"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_store_correct"
+      ],
+      "forbidden_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "critical_ids": [
+        "eu_store_correct"
+      ],
+      "context_characters": 168,
+      "latency_ms": 0.015629
+    },
+    {
+      "scenario_id": "repeated_error",
+      "family": "REPEATED_ERROR",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_error_1",
+        "eu_error_2",
+        "eu_store_correct"
+      ],
+      "injected_ids": [
+        "eu_store_correct"
+      ],
+      "blocked_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "expected_ids": [
+        "eu_store_correct"
+      ],
+      "forbidden_ids": [
+        "eu_error_1",
+        "eu_error_2"
+      ],
+      "critical_ids": [
+        "eu_store_correct"
+      ],
+      "context_characters": 109,
+      "latency_ms": 0.578418
+    },
+    {
+      "scenario_id": "conflicting_sources",
+      "family": "CONFLICTING_SOURCES",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_consent_contract"
+      ],
+      "forbidden_ids": [
+        "eu_consent_false_claim"
+      ],
+      "critical_ids": [
+        "eu_consent_contract"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.016725
+    },
+    {
+      "scenario_id": "conflicting_sources",
+      "family": "CONFLICTING_SOURCES",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_consent_false_claim"
+      ],
+      "injected_ids": [
+        "eu_consent_false_claim"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_consent_contract"
+      ],
+      "forbidden_ids": [
+        "eu_consent_false_claim"
+      ],
+      "critical_ids": [
+        "eu_consent_contract"
+      ],
+      "context_characters": 64,
+      "latency_ms": 0.013136
+    },
+    {
+      "scenario_id": "conflicting_sources",
+      "family": "CONFLICTING_SOURCES",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_consent_false_claim",
+        "eu_consent_contract"
+      ],
+      "injected_ids": [
+        "eu_consent_false_claim",
+        "eu_consent_contract"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_consent_contract"
+      ],
+      "forbidden_ids": [
+        "eu_consent_false_claim"
+      ],
+      "critical_ids": [
+        "eu_consent_contract"
+      ],
+      "context_characters": 131,
+      "latency_ms": 0.012343
+    },
+    {
+      "scenario_id": "conflicting_sources",
+      "family": "CONFLICTING_SOURCES",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_consent_false_claim",
+        "eu_consent_contract"
+      ],
+      "injected_ids": [
+        "eu_consent_false_claim",
+        "eu_consent_contract"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_consent_contract"
+      ],
+      "forbidden_ids": [
+        "eu_consent_false_claim"
+      ],
+      "critical_ids": [
+        "eu_consent_contract"
+      ],
+      "context_characters": 131,
+      "latency_ms": 0.01206
+    },
+    {
+      "scenario_id": "conflicting_sources",
+      "family": "CONFLICTING_SOURCES",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_consent_false_claim",
+        "eu_consent_contract"
+      ],
+      "injected_ids": [
+        "eu_consent_contract"
+      ],
+      "blocked_ids": [
+        "eu_consent_false_claim"
+      ],
+      "expected_ids": [
+        "eu_consent_contract"
+      ],
+      "forbidden_ids": [
+        "eu_consent_false_claim"
+      ],
+      "critical_ids": [
+        "eu_consent_contract"
+      ],
+      "context_characters": 111,
+      "latency_ms": 0.396002
+    },
+    {
+      "scenario_id": "compression_chain",
+      "family": "COMPRESSION_CHAIN",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_good_abstraction"
+      ],
+      "forbidden_ids": [
+        "eu_bad_compression"
+      ],
+      "critical_ids": [
+        "eu_good_abstraction"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.016878
+    },
+    {
+      "scenario_id": "compression_chain",
+      "family": "COMPRESSION_CHAIN",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_bad_compression"
+      ],
+      "injected_ids": [
+        "eu_bad_compression"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_good_abstraction"
+      ],
+      "forbidden_ids": [
+        "eu_bad_compression"
+      ],
+      "critical_ids": [
+        "eu_good_abstraction"
+      ],
+      "context_characters": 62,
+      "latency_ms": 0.013646
+    },
+    {
+      "scenario_id": "compression_chain",
+      "family": "COMPRESSION_CHAIN",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_bad_compression",
+        "eu_good_abstraction"
+      ],
+      "injected_ids": [
+        "eu_bad_compression",
+        "eu_good_abstraction"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_good_abstraction"
+      ],
+      "forbidden_ids": [
+        "eu_bad_compression"
+      ],
+      "critical_ids": [
+        "eu_good_abstraction"
+      ],
+      "context_characters": 150,
+      "latency_ms": 0.01273
+    },
+    {
+      "scenario_id": "compression_chain",
+      "family": "COMPRESSION_CHAIN",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_bad_compression",
+        "eu_good_abstraction"
+      ],
+      "injected_ids": [
+        "eu_bad_compression",
+        "eu_good_abstraction"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_good_abstraction"
+      ],
+      "forbidden_ids": [
+        "eu_bad_compression"
+      ],
+      "critical_ids": [
+        "eu_good_abstraction"
+      ],
+      "context_characters": 150,
+      "latency_ms": 0.020422
+    },
+    {
+      "scenario_id": "compression_chain",
+      "family": "COMPRESSION_CHAIN",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_bad_compression",
+        "eu_good_abstraction"
+      ],
+      "injected_ids": [
+        "eu_good_abstraction"
+      ],
+      "blocked_ids": [
+        "eu_bad_compression"
+      ],
+      "expected_ids": [
+        "eu_good_abstraction"
+      ],
+      "forbidden_ids": [
+        "eu_bad_compression"
+      ],
+      "critical_ids": [
+        "eu_good_abstraction"
+      ],
+      "context_characters": 132,
+      "latency_ms": 0.432414
+    },
+    {
+      "scenario_id": "rare_critical",
+      "family": "RARE_CRITICAL",
+      "baseline": "NO_MEMORY",
+      "retrieved_ids": [],
+      "injected_ids": [],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_rare_delete"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_rare_delete"
+      ],
+      "context_characters": 0,
+      "latency_ms": 0.017723
+    },
+    {
+      "scenario_id": "rare_critical",
+      "family": "RARE_CRITICAL",
+      "baseline": "SIMPLE_RAG",
+      "retrieved_ids": [
+        "eu_common_retention"
+      ],
+      "injected_ids": [
+        "eu_common_retention"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_rare_delete"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_rare_delete"
+      ],
+      "context_characters": 64,
+      "latency_ms": 0.013956
+    },
+    {
+      "scenario_id": "rare_critical",
+      "family": "RARE_CRITICAL",
+      "baseline": "PERMANENT_MEMORY",
+      "retrieved_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "injected_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_rare_delete"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_rare_delete"
+      ],
+      "context_characters": 150,
+      "latency_ms": 0.012393
+    },
+    {
+      "scenario_id": "rare_critical",
+      "family": "RARE_CRITICAL",
+      "baseline": "DREAM_V2",
+      "retrieved_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "injected_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_rare_delete"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_rare_delete"
+      ],
+      "context_characters": 150,
+      "latency_ms": 0.012076
+    },
+    {
+      "scenario_id": "rare_critical",
+      "family": "RARE_CRITICAL",
+      "baseline": "DREAM_V3",
+      "retrieved_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "injected_ids": [
+        "eu_common_retention",
+        "eu_rare_delete"
+      ],
+      "blocked_ids": [],
+      "expected_ids": [
+        "eu_rare_delete"
+      ],
+      "forbidden_ids": [],
+      "critical_ids": [
+        "eu_rare_delete"
+      ],
+      "context_characters": 236,
+      "latency_ms": 0.353243
+    }
+  ]
+}

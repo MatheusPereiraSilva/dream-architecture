@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use DREAM v3, please cite the software release and the accompanying paper."
+title: "DREAM v3 — Dynamic Retention Episodic Architecture for Memory: Governed Memory through the Separation of Retention and Influence"
+type: software
+version: "3.0.0-rc.4"
+date-released: 2026-07-19
+authors:
+  - family-names: "Pereira da Silva"
+    given-names: "Matheus"
+repository-code: "TO_BE_ADDED_BEFORE_PUBLICATION"
+url: "https://zenodo.org/records/18224436"
+abstract: >-
+  DREAM (Dynamic Retention Episodic Architecture for Memory) v3 is a model-independent reference architecture for governed episodic
+  memory. It separates memory retention from query-conditioned influence and
+  introduces auditable meta-memory, a state-aware Hygiene Gate, contradiction
+  handling, provenance lineage, recalibration, governed context construction,
+  and immutable decision traces.
+keywords:
+  - persistent AI memory
+  - episodic memory
+  - memory governance
+  - provenance
+  - contradiction handling
+  - semantic drift
+  - AI agents
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "DREAM v3 — Dynamic Retention Episodic Architecture for Memory: Governed Memory through the Separation of Retention and Influence"
+  authors:
+    - family-names: "Pereira da Silva"
+      given-names: "Matheus"
+  year: 2026
+  status: "preprint draft"

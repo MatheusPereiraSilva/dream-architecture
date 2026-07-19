@@ -1,0 +1,91 @@
+flowchart TB
+  %% DREAM V3 — Complete Architecture
+  subgraph GOV["A. User Governance & Experience"]
+    X["New experience / interaction"] --> O{"Explicit opt-in?"}
+    O -->|No| W["Working context only"]
+    O -->|Yes| T["Raw episodic trace"]
+    U["User controls: inspect · correct · export · delete"]
+  end
+
+  subgraph ING["B. Ingestion & Episodic Unit v3"]
+    T --> N["Ingestion, normalization & classification"]
+    N --> EU["Episodic Unit v3"]
+    EU --> MM["Meta-memory contract\nsource · confidence · uncertainty · salience\ncontradiction · temporal relevance · policy version"]
+    EU --> LN["Provenance & compression lineage\nsource anchors · derived_from · transformation history"]
+  end
+
+  subgraph MEM["C. Persistence & Retention Plane"]
+    EU --> ARM["ARM / Retention Policy Engine\nmeaningful revisits · TTL · tier lifecycle"]
+    MM --> MS[("Versioned Memory Store")]
+    LN --> MS
+    ARM --> MS
+    MS --> HOT[("Hot tier")]
+    MS --> COLD[("Cold / dormant tier")]
+    MS --> ARCH[("Archive")]
+    ARM -.->|expiry candidate| PRUNE["Policy-governed prune"]
+    U -->|delete overrides retention| PRUNE
+  end
+
+  subgraph INF["D. Retrieval & Controlled Influence Plane"]
+    Q["New query / task"] --> RE["Semantic / hybrid retrieval"]
+    MS --> RE
+    RE --> CAND["Candidate memories\nretrieval ≠ authorization"]
+    CAND --> IPE["Influence Policy Engine\nindependent InfluenceScore"]
+    MM --> IPE
+    IPE --> HG{"Hygiene Gate"}
+    HG -->|ALLOW| AL["Authorized memory"]
+    HG -->|ALLOW_AS_UNCERTAIN| UNC["Explicitly uncertain memory"]
+    HG -->|ARBITRATE| CON["Conflicted memory group"]
+    HG -->|LOW_INFLUENCE| LOW["Reduced / omitted influence"]
+    HG -->|QUARANTINE or BLOCK| QUAR["Quarantine — no factual injection"]
+    AL --> CB["Governed Context Builder"]
+    UNC --> CB
+    CON --> CB
+    LOW --> CB
+    CB --> LLM["Model / Reasoning Engine"]
+    W --> LLM
+    LLM --> OUT["Output / decision"]
+  end
+
+  subgraph MAINT["E. Asynchronous Hygiene & Maintenance"]
+    MS --> HC["Scheduled hygiene cycle"]
+    HC --> CC["Contradiction detection"]
+    CC --> ER["Epistemic Reconciliation\nsource comparison · grounding · recalibration"]
+    HC --> SC["Semantic consolidation"]
+    SC --> ABS["Semantic abstraction\nlineage preserved"]
+    ABS --> MS
+    HC --> PC["Pruning candidate analysis\nredundancy · age · uncertainty · marginal utility"]
+    PC --> ARM
+    ER --> MM
+    QUAR --> ER
+  end
+
+  subgraph AUD["F. Audit, Feedback & Anti-Reinforcement"]
+    OUT --> IA["Downstream Influence Audit"]
+    IA --> EV["Typed events\nretrieved · injected · used · confirmed · corrected"]
+    EV --> VP{"Validation Policy"}
+    VP -->|retrieved / injected / used| LOG["Audit only — no trust reward"]
+    VP -->|external or user confirmation| CONF["Controlled confidence update"]
+    VP -->|correction / contradiction| RECL["Recalibration or conflict creation"]
+    CONF --> MM
+    RECL --> ER
+    LOG --> TRACE[("Immutable Decision Trace")]
+    HG --> TRACE
+    IPE --> TRACE
+  end
+
+  U -->|correction| ER
+  U -->|inspection| TRACE
+
+  classDef input fill:#e8f1ff,stroke:#2563eb,color:#102a56;
+  classDef core fill:#ede9fe,stroke:#7c3aed,color:#2e1065;
+  classDef store fill:#ecfdf5,stroke:#059669,color:#064e3b;
+  classDef gate fill:#fff7ed,stroke:#ea580c,color:#7c2d12;
+  classDef danger fill:#fff1f2,stroke:#e11d48,color:#881337;
+  classDef audit fill:#f8fafc,stroke:#475569,color:#0f172a;
+  class X,O,Q,U,W input;
+  class EU,MM,LN,IPE,CB,LLM core;
+  class MS,HOT,COLD,ARCH,ABS store;
+  class HG,ARM,VP gate;
+  class PRUNE,QUAR,CON danger;
+  class IA,EV,LOG,TRACE audit;

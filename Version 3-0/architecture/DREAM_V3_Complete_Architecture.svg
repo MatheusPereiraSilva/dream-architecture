@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1500" viewBox="0 0 2200 1500">
+<defs>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#e5e7eb} .title{font-size:34px;font-weight:700;fill:#fff}.sub{font-size:16px;fill:#94a3b8}.lane{fill:#101827;stroke:#334155;stroke-width:2}.lh{font-size:21px;font-weight:700;fill:#93c5fd}.box{fill:#1f2937;stroke:#64748b;stroke-width:2;rx:10}.core{fill:#2e2559;stroke:#8b5cf6}.store{fill:#11352e;stroke:#10b981}.gate{fill:#422a17;stroke:#f97316}.danger{fill:#461d29;stroke:#f43f5e}.audit{fill:#18202d;stroke:#94a3b8}.t{font-size:16px;text-anchor:middle;font-weight:600}.s{font-size:13px;text-anchor:middle;fill:#cbd5e1}.edge{stroke:#94a3b8;stroke-width:2;fill:none;marker-end:url(#a)}.dash{stroke-dasharray:8 7}.label{font-size:13px;fill:#cbd5e1}.note{fill:#0f172a;stroke:#475569;stroke-width:1.5;rx:8}.nt{font-size:14px;fill:#cbd5e1}
+  </style>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="2200" height="1500" fill="#070b12"/>
+<text x="70" y="58" class="title">DREAM v3 — Complete Governed Memory Architecture</text>
+<text x="70" y="88" class="sub">Dynamic Retention Episodic Architecture for Memory · retention ≠ influence · model-agnostic reference architecture</text>
+
+<!-- lanes -->
+<rect x="40" y="120" width="410" height="1315" class="lane" rx="14"/><text x="65" y="158" class="lh">A · INGESTION &amp; GOVERNANCE</text>
+<rect x="470" y="120" width="410" height="1315" class="lane" rx="14"/><text x="495" y="158" class="lh">B · RETENTION PLANE</text>
+<rect x="900" y="120" width="610" height="1315" class="lane" rx="14"/><text x="925" y="158" class="lh">C · CONTROLLED INFLUENCE PLANE</text>
+<rect x="1530" y="120" width="630" height="1315" class="lane" rx="14"/><text x="1555" y="158" class="lh">D · HYGIENE, AUDIT &amp; FEEDBACK</text>
+
+<!-- lane A -->
+<rect x="100" y="195" width="290" height="62" class="box"/><text x="245" y="220" class="t">New experience / interaction</text><text x="245" y="242" class="s">raw working context</text>
+<path d="M245 257V297" class="edge"/>
+<path d="M245 290l95 62-95 62-95-62z" class="gate"/><text x="245" y="348" class="t">Explicit opt-in?</text><text x="245" y="370" class="s">per memory / session</text>
+<rect x="65" y="450" width="170" height="62" class="box"/><text x="150" y="476" class="t">No persistence</text><text x="150" y="498" class="s">working context only</text>
+<rect x="255" y="450" width="170" height="62" class="box"/><text x="340" y="476" class="t">Raw episodic trace</text><text x="340" y="498" class="s">consented source</text>
+<path d="M190 389L150 450" class="edge"/><text x="143" y="424" class="label">NO</text><path d="M300 389L340 450" class="edge"/><text x="341" y="424" class="label">YES</text>
+<path d="M340 512V552" class="edge"/>
+<rect x="255" y="552" width="170" height="78" class="box"/><text x="340" y="579" class="t">Ingestion</text><text x="340" y="601" class="s">normalize · classify</text><text x="340" y="619" class="s">anchor source</text>
+<path d="M340 630V670" class="edge"/>
+<rect x="225" y="670" width="200" height="78" class="box core"/><text x="325" y="700" class="t">Episodic Unit v3</text><text x="325" y="723" class="s">versioned canonical object</text>
+<rect x="65" y="790" width="170" height="112" class="box core"/><text x="150" y="817" class="t">Meta-memory</text><text x="150" y="840" class="s">confidence · uncertainty</text><text x="150" y="859" class="s">salience · contradiction</text><text x="150" y="878" class="s">temporal relevance</text>
+<rect x="255" y="790" width="170" height="112" class="box core"/><text x="340" y="817" class="t">Provenance</text><text x="340" y="840" class="s">source anchors</text><text x="340" y="859" class="s">compression lineage</text><text x="340" y="878" class="s">transformation history</text>
+<path d="M280 748L150 790" class="edge"/><path d="M365 748L340 790" class="edge"/>
+<rect x="85" y="1040" width="320" height="104" class="note"/><text x="105" y="1068" class="nt">USER CONTROLS</text><text x="105" y="1093" class="nt">inspect · correct · export · revoke · delete</text><text x="105" y="1118" class="nt">Deletion overrides TTL, influence and lineage.</text>
+
+<!-- lane B -->
+<rect x="525" y="250" width="300" height="92" class="box gate"/><text x="675" y="280" class="t">ARM · Retention Policy Engine</text><text x="675" y="304" class="s">meaningful revisits · TTL</text><text x="675" y="323" class="s">lifecycle · retention score</text>
+<rect x="525" y="410" width="300" height="78" class="box store"/><text x="675" y="441" class="t">Versioned Memory Store</text><text x="675" y="465" class="s">EU + meta-memory + lineage</text>
+<path d="M675 342V410" class="edge"/>
+<rect x="500" y="560" width="110" height="70" class="box store"/><text x="555" y="590" class="t">Hot tier</text><text x="555" y="612" class="s">active</text>
+<rect x="620" y="560" width="110" height="70" class="box store"/><text x="675" y="590" class="t">Cold tier</text><text x="675" y="612" class="s">dormant</text>
+<rect x="740" y="560" width="110" height="70" class="box store"/><text x="795" y="590" class="t">Archive</text><text x="795" y="612" class="s">preserved</text>
+<path d="M625 488L555 560" class="edge"/><path d="M675 488V560" class="edge"/><path d="M725 488L795 560" class="edge"/>
+<rect x="525" y="735" width="300" height="88" class="box danger"/><text x="675" y="766" class="t">Policy-governed pruning</text><text x="675" y="790" class="s">expiry candidate ≠ automatic deletion</text><text x="675" y="809" class="s">user deletion has precedence</text>
+<path d="M675 630V735" class="edge dash"/>
+<rect x="500" y="930" width="350" height="160" class="note"/><text x="520" y="960" class="nt">RETENTION QUESTION</text><text x="520" y="990" class="nt">“For how long should this memory exist?”</text><text x="520" y="1025" class="nt">ARM never authorizes cognitive influence.</text><text x="520" y="1055" class="nt">Retrieval alone never renews TTL.</text>
+
+<!-- connections A-B -->
+<path d="M425 710H475Q500 710 500 680V342Q500 296 525 296" class="edge"/><path d="M425 846H470Q495 846 495 449H525" class="edge"/>
+
+<!-- lane C -->
+<rect x="955" y="195" width="220" height="62" class="box"/><text x="1065" y="221" class="t">New query / task</text><text x="1065" y="243" class="s">current inference request</text>
+<rect x="1235" y="195" width="220" height="62" class="box"/><text x="1345" y="221" class="t">Semantic / hybrid retrieval</text><text x="1345" y="243" class="s">search over memory store</text>
+<path d="M1175 226H1235" class="edge"/><path d="M825 449H880Q900 449 900 300Q900 226 1235 226" class="edge"/>
+<path d="M1345 257V310" class="edge"/>
+<rect x="1085" y="310" width="260" height="70" class="box"/><text x="1215" y="338" class="t">Candidate memories</text><text x="1215" y="361" class="s">retrieval ≠ authorization</text>
+<path d="M1215 380V430" class="edge"/>
+<rect x="1060" y="430" width="310" height="96" class="box core"/><text x="1215" y="460" class="t">Influence Policy Engine</text><text x="1215" y="484" class="s">independent InfluenceScore</text><text x="1215" y="505" class="s">scope · confidence · conflict · evidence</text>
+<path d="M1215 526V575" class="edge"/>
+<path d="M1215 565l105 70-105 70-105-70z" class="gate"/><text x="1215" y="631" class="t">Hygiene Gate</text><text x="1215" y="653" class="s">single authorization point</text>
+<rect x="930" y="755" width="170" height="72" class="box core"/><text x="1015" y="784" class="t">ALLOW</text><text x="1015" y="807" class="s">authorized memory</text>
+<rect x="1115" y="755" width="200" height="72" class="box gate"/><text x="1215" y="784" class="t">UNCERTAIN / CONFLICT</text><text x="1215" y="807" class="s">explicitly marked</text>
+<rect x="1330" y="755" width="150" height="72" class="box danger"/><text x="1405" y="784" class="t">BLOCK</text><text x="1405" y="807" class="s">quarantine</text>
+<path d="M1160 684L1015 755" class="edge"/><path d="M1215 705V755" class="edge"/><path d="M1270 684L1405 755" class="edge"/>
+<rect x="1050" y="900" width="330" height="86" class="box core"/><text x="1215" y="932" class="t">Governed Context Builder</text><text x="1215" y="957" class="s">one controlled path into inference</text>
+<path d="M1015 827L1130 900" class="edge"/><path d="M1215 827V900" class="edge"/>
+<path d="M1215 986V1040" class="edge"/>
+<rect x="1050" y="1040" width="330" height="76" class="box core"/><text x="1215" y="1070" class="t">Model / Reasoning Engine</text><text x="1215" y="1094" class="s">model weights remain unchanged</text>
+<path d="M1215 1116V1170" class="edge"/>
+<rect x="1080" y="1170" width="270" height="68" class="box"/><text x="1215" y="1198" class="t">Output / decision</text><text x="1215" y="1221" class="s">downstream behavior</text>
+<rect x="960" y="1300" width="500" height="90" class="note"/><text x="980" y="1329" class="nt">INFLUENCE QUESTION</text><text x="980" y="1355" class="nt">“May this memory shape the current model conditioning?”</text><text x="980" y="1378" class="nt">Persistence does not grant authority.</text>
+
+<!-- lane D -->
+<rect x="1575" y="195" width="250" height="72" class="box"/><text x="1700" y="223" class="t">Scheduled hygiene cycle</text><text x="1700" y="246" class="s">asynchronous maintenance</text>
+<rect x="1870" y="195" width="240" height="72" class="box audit"/><text x="1990" y="223" class="t">Influence Audit</text><text x="1990" y="246" class="s">post-output trace</text>
+<rect x="1560" y="345" width="190" height="80" class="box danger"/><text x="1655" y="374" class="t">Contradiction detection</text><text x="1655" y="398" class="s">conflict groups</text>
+<rect x="1765" y="345" width="180" height="80" class="box store"/><text x="1855" y="374" class="t">Consolidation</text><text x="1855" y="398" class="s">lineage preserved</text>
+<rect x="1960" y="345" width="170" height="80" class="box gate"/><text x="2045" y="374" class="t">Prune analysis</text><text x="2045" y="398" class="s">candidate signal</text>
+<path d="M1650 267L1655 345" class="edge"/><path d="M1700 267L1855 345" class="edge"/><path d="M1750 267L2045 345" class="edge"/>
+<rect x="1560" y="505" width="300" height="104" class="box gate"/><text x="1710" y="536" class="t">Epistemic Reconciliation</text><text x="1710" y="561" class="s">source comparison · grounding</text><text x="1710" y="582" class="s">confidence recalibration</text>
+<path d="M1655 425L1710 505" class="edge"/>
+<rect x="1880" y="505" width="250" height="104" class="box store"/><text x="2005" y="536" class="t">Semantic abstraction</text><text x="2005" y="561" class="s">derived_from preserved</text><text x="2005" y="582" class="s">never replaces sources silently</text>
+<path d="M1855 425L2005 505" class="edge"/>
+<path d="M2045 425V470Q2045 490 2025 490H1880" class="edge dash"/><text x="1932" y="475" class="label">signal to ARM</text>
+<rect x="1870" y="700" width="240" height="112" class="box audit"/><text x="1990" y="729" class="t">Typed feedback events</text><text x="1990" y="753" class="s">retrieved · injected · used</text><text x="1990" y="774" class="s">confirmed · corrected</text><text x="1990" y="795" class="s">events are not equivalent</text>
+<path d="M1990 267V700" class="edge"/>
+<path d="M1990 812l100 66-100 66-100-66z" class="gate"/><text x="1990" y="874" class="t">Validation Policy</text><text x="1990" y="896" class="s">anti-reinforcement</text>
+<rect x="1555" y="1010" width="180" height="86" class="box audit"/><text x="1645" y="1040" class="t">Audit only</text><text x="1645" y="1064" class="s">no trust reward</text><text x="1645" y="1083" class="s">for exposure / use</text>
+<rect x="1750" y="1010" width="180" height="86" class="box core"/><text x="1840" y="1040" class="t">Confirm</text><text x="1840" y="1064" class="s">controlled metadata</text><text x="1840" y="1083" class="s">update</text>
+<rect x="1945" y="1010" width="180" height="86" class="box danger"/><text x="2035" y="1040" class="t">Correct</text><text x="2035" y="1064" class="s">recalibrate / create</text><text x="2035" y="1083" class="s">conflict</text>
+<path d="M1930 930L1645 1010" class="edge"/><path d="M1990 944L1840 1010" class="edge"/><path d="M2050 930L2035 1010" class="edge"/>
+<rect x="1660" y="1190" width="370" height="82" class="box audit"/><text x="1845" y="1221" class="t">Immutable Decision Trace</text><text x="1845" y="1246" class="s">inputs · scores · policy version · decision · lineage</text>
+<path d="M1645 1096L1765 1190" class="edge"/>
+
+<!-- cross-plane feedback -->
+<path d="M1350 1204H1870" class="edge"/>
+<path d="M1560 557H1490Q1470 557 1470 635H1320" class="edge dash"/><text x="1410" y="542" class="label">conflict decision</text>
+<path d="M1880 557H1530Q1510 557 1510 449H825" class="edge dash"/><text x="1420" y="438" class="label">persist abstraction + lineage</text>
+<path d="M1840 1010V965Q1840 945 1520 945H1380" class="edge dash"/><text x="1555" y="932" class="label">validated metadata update</text>
+<path d="M2035 1010V630Q2035 610 1860 557" class="edge dash"/>
+<path d="M1105 635H890Q870 635 870 1231H1660" class="edge dash"/><text x="920" y="1215" class="label">gate + influence decisions</text>
+<path d="M405 1092H525" class="edge dash"/><path d="M405 1115H930Q950 1115 950 1078H1050" class="edge dash"/>
+
+<!-- legend -->
+<rect x="1555" y="1320" width="575" height="86" class="note"/><rect x="1580" y="1344" width="24" height="18" class="core"/><text x="1615" y="1359" class="nt">core governance</text><rect x="1740" y="1344" width="24" height="18" class="store"/><text x="1775" y="1359" class="nt">persistent state</text><rect x="1900" y="1344" width="24" height="18" class="gate"/><text x="1935" y="1359" class="nt">policy / gate</text><rect x="2050" y="1344" width="24" height="18" class="danger"/><text x="2085" y="1359" class="nt">blocked / conflict</text><text x="1580" y="1387" class="nt">Dashed arrows = governed feedback; solid arrows = primary data/control flow.</text>
+</svg>
