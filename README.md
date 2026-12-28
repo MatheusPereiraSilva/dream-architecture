@@ -62,6 +62,12 @@ DREAM v3 separates two independent responsibilities:
 
 Retrieval therefore produces a candidate, not authorization.
 
+## December 2026 experimental extension
+
+The [December 2026 source snapshot](Version%203-0/experimental-2026-12/) preserves DREAM Core 0.7.0, Lab 0.1.6, and the DREAM-A authority experiments (v0.1–v0.3). This is an experimental extension, not a replacement of the original v3 publication. It includes frozen code, test suites, protocols and exact model provenance. The full reproducibility artifact (including synthetic inputs and numerical evidence) is identified by [10.5281/zenodo.25731549](https://doi.org/10.5281/zenodo.25731549).
+
+The extended campaign identified limitations as well as conditional benefits: the original primary governance hypothesis was not supported, the authority extension failed recall non-inferiority on its reserved evaluation, and contradiction handling remains unresolved. No peer-reviewed or universal superiority claim is made. Refer to the source snapshot for scope and reproduction boundaries.
+
 ## DREAM v3 core capabilities
 
 - Independent retention and influence policies.
@@ -156,7 +162,7 @@ Run the complete regression suite:
 python -m unittest discover -s tests -v
 ```
 
-The current reference core contains **46 unit and integration tests**.
+The original July reference core contains **46 unit and integration tests**. The December experimental Core 0.7.0 adds audit and temporal regressions (77 tests).
 
 ## Interactive governance playground
 
@@ -260,17 +266,7 @@ Earlier versions remain governed by the licenses distributed with their respecti
 
 ## Citation
 
-Until the DREAM v3 DOI is published, cite the version-specific `CITATION.cff` included under `Version 3-0/`.
-
-The current public DREAM record is:
-
-```text
-Pereira da Silva, Matheus. DREAM — Dynamic Retention Episodic Architecture for Memory.
-Zenodo record 18224436.
-https://zenodo.org/records/21444883
-```
-
-After the v3 Zenodo release, this section should be updated with its version-specific DOI and public record URL.
+The original version-specific DREAM v3.0 record is [10.5281/zenodo.21444883](https://doi.org/10.5281/zenodo.21444883). Cite that record for the published architecture. Cite [DREAM v3 — Experimental Reproduction Artifacts and Benchmarks, version 1.0.0 (10.5281/zenodo.25731549)](https://doi.org/10.5281/zenodo.25731549) for the December 2026 experimental artifacts. These are distinct research records.
 
 ## Attribution
 

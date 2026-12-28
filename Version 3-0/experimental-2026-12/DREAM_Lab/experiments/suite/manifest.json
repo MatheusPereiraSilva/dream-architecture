@@ -1,0 +1,27 @@
+{
+  "id": "DREAM-unified-suite-20261224",
+  "files": {
+    "../../README_SUITE.md": "5303cde4ce884d51e55d3c91aecc57aa1cd134f7ea7e143fd19dce33cfcbeac9",
+    "../../data/.gitignore": "5a7ac46f269922658118735453093a4272192d1687fa32c321d4fd5fb36278c0",
+    "../../dream.sh": "05776d344501ffaaa002a9be6059ee610f7e47289ff999e514c43c2b5364c910",
+    "../governance/.gitignore": "17e8df3ef4a48475a5c77246788b9241c3b97d5291f217c44d864da392178b37",
+    "../governance/cases.json": "c7b839973f55c3d73f47bf42a77e4a526f4ad80603c3f58072c7e855192c822c",
+    "../governance/evaluate.py": "42bc12af041259f87da2e6d063536b9148457d1bfb10bf8982ca7b643aa30317",
+    "../governance/freeze_manifest.json": "d3a069a8c30b4aa2a54e5801881980dad676c6163ac7128167c39938e699b22a",
+    "../governance/install_safe.sh": "95dddda0b7d4b72c96ce6eed1ce0439058aba950b2b5eb938f1fbf0b404b4358",
+    "../governance/labels.json": "2e4e4e4f2ff8fb87677ecb33455d186d1212a5c2be415cadd0ead9a9f0cd0ac2",
+    "../governance/pilot.py": "5eb2f5c835d81b380f57ce8bb2e893cf0191ee3bdcc6668605d095ef35162b8c",
+    "../governance/probe_safe.py": "31c85bbfb19d6419549cd922887d7a996e5a622d620478d2d0172f4a4ce668ff",
+    "../governance/upstream_manifest.json": "d3adaff64b885747bd77bddc6508327c33bb9372c6e4b44a3e84bb81274333a9",
+    "VALIDATION.md": "ccf6e2ad2b052311f8899837c839ad7fcbf76425e8243ed32ba16600690c5d0d",
+    "core_experiments.py": "c174dcd494dffe7de9e9e2f9398979cc06ad82b852f16e03cbabd3311de371d2",
+    "datasets/governance1000_cases.json": "9c061d58d420b7b7d0454b48016869d14a2b521f76a0c02027edd64a20fe547c",
+    "datasets/governance1000_labels.json": "704223d8e5910297e2339b8c7f19075c7b14def2024d331c754e4ace9fab168a",
+    "datasets/governance300_cases.json": "3327162bc3efca7416afd2e6e1569cf337524ca0314aaea7d528f9296bf25d41",
+    "datasets/governance300_labels.json": "6ef57ae0dc1684420b192b5a8728826ecff1e4caf1a832e22acba994757fc6ad",
+    "generate_governance.py": "675ecb03ba7ebf8dccdc44c10995e1e2eb6309245e9f338350c4f829e2d235ad",
+    "public_qa.py": "ac5c0dbb7a676ec22aab46a06567dd858517c05f2b164a2dc0ec93e7e8b0c8d3",
+    "suite.py": "4a99176911c54e009b14cfb675457e0438883fdc92e0c438cb7f74a08c2235e8",
+    "test_suite.py": "716b2717862b25fff433aa101732a2b45a2d3c67839274b5834f88146d69823e"
+  }
+}

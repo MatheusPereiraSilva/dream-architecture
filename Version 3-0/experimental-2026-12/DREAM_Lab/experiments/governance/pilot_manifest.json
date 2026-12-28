@@ -1,0 +1,27 @@
+{
+  "id": "DREAM-SAFE-pilot30-v1-packaging-r2-20261224",
+  "files": {
+    "PROTOCOLO_EXPERIMENTAL_v1.md": "c134bb228b54434fde7f09fc290ec60c5157b80ce443309aeb3e7a3d956ef52b",
+    "README.md": "45d527c74c10e593c5b0552c02dded7d3a5306bdf63aa4424ece6412f675f73a",
+    "cases.json": "c7b839973f55c3d73f47bf42a77e4a526f4ad80603c3f58072c7e855192c822c",
+    "check_bundle.py": "292fa06804701e89f95b0ddd620174083db6f555adb2bad8edfa583b9e129021",
+    "evaluate.py": "42bc12af041259f87da2e6d063536b9148457d1bfb10bf8982ca7b643aa30317",
+    "freeze_manifest.json": "d3a069a8c30b4aa2a54e5801881980dad676c6163ac7128167c39938e699b22a",
+    "generate_cases.py": "0caa4cbb87c4986b2c3123d50c86b17ebed9e92a4b120a79d1553fa46a5af732",
+    "install_safe.sh": "95dddda0b7d4b72c96ce6eed1ce0439058aba950b2b5eb938f1fbf0b404b4358",
+    "labels.json": "2e4e4e4f2ff8fb87677ecb33455d186d1212a5c2be415cadd0ead9a9f0cd0ac2",
+    "lattice_checks.py": "d5128ed701d7dbda46e2711d1007d9f6f7bb991b28c7bc286c37618c180d24bc",
+    "lattice_results_local.json": "00591732de4dbe77880a64e828c15363f1a35d40338c5f8b1c3f97fdf6bf87bf",
+    "locomo_selection.json": "69cb4a5b9d2dde30030274a84159d9557760ed60abdf5f1f1efcb4922371096a",
+    "pilot.py": "5eb2f5c835d81b380f57ce8bb2e893cf0191ee3bdcc6668605d095ef35162b8c",
+    "probe_safe.py": "31c85bbfb19d6419549cd922887d7a996e5a622d620478d2d0172f4a4ce668ff",
+    "requirements_reference_pc.txt": "71979656491ae926b93817ef315dfa5698aa3e7f9fa3f763614e1c8948be5d0e",
+    "test_pilot.py": "a020b0e1dc97995233783c209d2f7782a6601887961a523852e1ae48c4cea73d",
+    "test_probe.py": "5e4be20ccc8d428f2db834c7d40ea8a88158210a3bbb4fbf8d10bb1458ea0987",
+    "tests_local.txt": "86c91baa8a6a67453587418f09af20bb914110d3de2693eadf33aedc83705316",
+    "transport_tests_local.txt": "b49c395ef932ac188a580b53d055580636c38b3aca7136330c40c9c3d58b0516",
+    "upstream_manifest.json": "d3adaff64b885747bd77bddc6508327c33bb9372c6e4b44a3e84bb81274333a9",
+    "../../governance.sh": "8f9733e1bf535f3793039e7be797353873800272ec894dfbf68afcc67948f7a0",
+    "../../LEIA_PRIMEIRO_GOVERNANCA.md": "757205fdec5cefd43e85a0f7fc518f7a7bda5462815bf24f68a9f2fa02cbbf61"
+  }
+}

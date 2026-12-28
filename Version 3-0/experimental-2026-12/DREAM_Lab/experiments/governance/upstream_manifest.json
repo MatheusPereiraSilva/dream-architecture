@@ -1,0 +1,17 @@
+{
+  "repo": "https://github.com/LVenum/SAFE-Mem.git",
+  "commit": "e6cbe4a428c0dc057bc28ced90d4684d620c56d5",
+  "git_blobs": {
+    "pyproject.toml": "76b43bfe193d2cd275c9e7009fb9893404a67d42",
+    "src/ams/core/lattice.py": "28c2615c3982a01be3a850d793382859c61871d8",
+    "src/ams/memory/typed.py": "ce927b3e9e1937ee75ccee31758e4d71969cdeb3",
+    "src/ams/eval/build.py": "e33cb747a01f7690af4a9a28c10a5ad981fa4c85",
+    "src/ams/eval/use_type.py": "d6baaf6ef2ddab8a8ebe004b6a067b8580ea5f68",
+    "src/ams/llm/types.py": "3816d9d65d9c946033e6ee18638169b2937eb479",
+    "src/ams/llm/registry.py": "8b940eed3703817ee44d0f2748fdf5d8c4759f1c",
+    "src/ams/core/prompts.py": "c66540cd115899411084d437a88a626733278ec2",
+    "configs/v31_mpbench_withhold.yaml": "c35f08bbb05e1e57fff3422c6a58a4fdc7385f13",
+    "configs/v31_locomo_withhold_a.yaml": "3136370ddb3b61760566ecafcf249a453a668fb3",
+    "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  }
+}

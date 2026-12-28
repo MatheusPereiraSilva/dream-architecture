@@ -1,0 +1,52 @@
+{
+  "verified_on": "2026-12-28",
+  "source": "Author terminal history, archived run digests and Hugging Face pointer metadata; no new weight download.",
+  "models": [
+    {
+      "model": "Qwen2.5-7B-Instruct",
+      "repository": "bartowski/Qwen2.5-7B-Instruct-GGUF",
+      "revision": "cbb359826916fce274d03a9ee3859f400d2b6f1a",
+      "filename": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "sha256": "da5c9930891bea8fef464ab3827008e1c461000d9911be8da474e0c6772f4689",
+      "license": "apache-2.0",
+      "download_url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/cbb359826916fce274d03a9ee3859f400d2b6f1a/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "evidence_url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/blob/cbb359826916fce274d03a9ee3859f400d2b6f1a/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "verification": "Pinned file pointer SHA-256 matches archived digest and local author SHA-256; GGUF dump confirms model identity."
+    },
+    {
+      "model": "Meta-Llama-3.1-8B-Instruct",
+      "repository": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "revision": "c17199b442aed9e7c9935d2a1b36ad9e1c0416a0",
+      "filename": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "sha256": "f2be3e1a239c12c9f3f01a962b11fb2807f8032fdb63b0a5502ea42ddef55e44",
+      "license": "llama3.1",
+      "download_url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/resolve/c17199b442aed9e7c9935d2a1b36ad9e1c0416a0/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "evidence_url": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/blob/c17199b442aed9e7c9935d2a1b36ad9e1c0416a0/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "verification": "Pinned file pointer SHA-256 matches archived digest."
+    },
+    {
+      "model": "Mistral-7B-Instruct-v0.3",
+      "repository": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+      "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+      "filename": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+      "license": "apache-2.0",
+      "download_url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "evidence_url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/blob/main/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "verification": "Main file pointer SHA-256 matches archived digest; displayed file commit 61fd416 matches pinned revision from author history. Pinned file page unavailable to web reader."
+    }
+  ],
+  "qwen_local_gguf_metadata": {
+    "architecture": "qwen2",
+    "name": "Qwen2.5 7B Instruct",
+    "finetune": "Instruct",
+    "size_label": "7B",
+    "license": "apache-2.0",
+    "file_type": 15,
+    "quantization_version": 2,
+    "base_model_repo_url": "https://huggingface.co/Qwen/Qwen2.5-7B"
+  }
+}

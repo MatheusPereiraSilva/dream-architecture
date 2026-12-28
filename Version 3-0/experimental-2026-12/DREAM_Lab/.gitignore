@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+models/*
+tools/llama.cpp/
+runs/*
+DREAM_external_locomo/locomo10.json
+DREAM_external_locomo/manifest.json
+DREAM_external_locomo/embedding_texts.json
+DREAM_external_locomo/vectors.npy
+DREAM_external_locomo/prepared.json
+DREAM_external_locomo/*.log

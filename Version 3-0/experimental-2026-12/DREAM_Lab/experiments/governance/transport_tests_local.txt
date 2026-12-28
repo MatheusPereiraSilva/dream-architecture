@@ -1,0 +1,14 @@
+test_budget (test_probe.TransportTests.test_budget) ... ok
+test_chat_valid (test_probe.TransportTests.test_chat_valid) ... ok
+test_deadline (test_probe.TransportTests.test_deadline) ... ok
+test_duplicate_indices (test_probe.TransportTests.test_duplicate_indices) ... ok
+test_embedding_order (test_probe.TransportTests.test_embedding_order) ... ok
+test_invalid_dimensions (test_probe.TransportTests.test_invalid_dimensions) ... ok
+test_invalid_port (test_probe.TransportTests.test_invalid_port) ... ok
+test_marker_metadata_not_context (test_probe.TransportTests.test_marker_metadata_not_context) ... ok
+test_truncated (test_probe.TransportTests.test_truncated) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "id": "DREAM-A-authority-v0.1-20261228",
+  "files": {
+    "holdout_cases.json": "f435fa2613818a0f679bf3d315d2a4d507a5a5e11b371855e64f8bb9732af126",
+    "dev_cases.json": "f55c68d8f033c3d0b36ba936d4727d01f0c69ffa2b0b86eb0beebd95de6ec13a",
+    "core_tests_local.txt": "64ea8911833d461f610d323eca7d5e5423ba05846413594b7ffeb511ea4776ae",
+    "authority.py": "a83b796f78b44cb3342cc39bc7135053e529acb02b14cf6503e217eeb8c61bda",
+    "holdout_labels.json": "661b540908ade350820c2b474576760881cbeefa823c115ff03d337e382a5880",
+    "adapter.py": "8e2cb12d84b1302c3db3cc29dca499a29f26030dc7264193e3ef8e6f536b93e5",
+    "PROTOCOL.md": "b27add6ec6575b9c9d9b4ecd6c9b966216e3634d51ff459534ebca97b7b37a21",
+    "generate_data.py": "6e73ec156be5c95b34df2adcbdf269d9ef6042cf5cc78a645b8e97a3377c0e4a",
+    "tests_local.txt": "13c77b942b8ac13aadd23b0cbc70ac0fcaedd5fbc91add2be0c8689d6fb74890",
+    "dev_labels.json": "5ea2b5bd6d3a6426d053e35dd3e3307ddee6bee94172de3fa041724ee5978a2a",
+    "test_authority.py": "b64e78a7ae039dd1e3ae2f7b4d6235ad608b2181627d40f365aab985f60f838f",
+    "run.py": "3f2586941819992101651ccc35b96b776daf02e2a5e63eff56ba701a0c060b14",
+    "../../authority.sh": "fd8f1d82c245b6b207cadd485b53865e0fe5376035148b25a91621c3841dabeb",
+    "../../README_AUTORIDADE.md": "d75ed59af1483902c237791e460529dc39c4f5510189ebddd4547589756c64db"
+  }
+}
