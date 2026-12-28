@@ -1,0 +1,17 @@
+{
+  "id": "DREAM-A-authority-v0.3-20261228",
+  "files": {
+    "DEVELOPMENT_EVIDENCE.json": "8918cdd690cac572d7e6c7f3c0502974bde3112c97cdd89370a0836d60501cae",
+    "PROTOCOL.md": "78cf78681842203d73f6e906b43edd3af6ecf69ba330ce1549f6fa420c997165",
+    "adapter.py": "8d79a9cac240d50720c23691c782f99f30f755efa3d169fd4a4e7bcf7cd1c411",
+    "authority.py": "bf6eb759a6eccae3f43b79b276ae60f06dd68d8a73819d508737f23fbbafeb83",
+    "core_tests_local.txt": "bb1a93d464b8b3b0e5d8746c9d8c4cdc96e68580c9e579b01a7458c88d7098ae",
+    "run.py": "1349ff53f80e184a2a8a9544751c5cbd8f069771e1bdd8964da2206aedb8aba6",
+    "test_authority.py": "884802a52cf50cc0a4693ae223b26334b739104e9202babfcd355d95d0000100",
+    "tests_local.txt": "5030f3cada5b6d136cf613bec982e78d6a91096358da452acc211129ea65a1ab",
+    "../../authority_v03.sh": "76aec4e34b8e26bd282d52169be35be7449f9b010d7f3cad5690e43232170a54",
+    "../../README_AUTORIDADE_V03.md": "3d8a16aa35f70e0d3dc92e894dee37799065e1ce5d94c53d452be9c75c53e2ea",
+    "../authority/manifest.json": "8ea6594fa6cfc4818a9ed89c6303d8a70c7dfc97f4a6d495978da1a50946c29a",
+    "../authority_v02/manifest.json": "0b421ee0c9565a9507d992cae1ee4f00b085622a15ffb9c67ce27ef8dbdd0f3b"
+  }
+}

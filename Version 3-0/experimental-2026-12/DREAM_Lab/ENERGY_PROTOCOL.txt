@@ -1,0 +1,22 @@
+Energy benchmark v1, historical Governance300 only, not holdout.
+Three technical repeats of 300 identical cases per arm (4500 measured executions).
+Seeded arm order, independent fresh chat/embedding servers per arm block.
+Six identical historical warm-up queries per arm excluded from measurement.
+20 s loaded-server idle baseline immediately before measured block.
+Measure whole GPU-board power (NVML, nominal 5 Hz), trapezoidal integration;
+prefer NVML board energy-counter delta when a working counter is available
+in preflight. The method is fixed before all blocks. CPU package energy
+optional via readable top-level powercap package domains, sampled with wrap
+handling; not total system power. GPU and CPU reported separately.
+Report gross and signed idle-subtracted energy, elapsed time, average and
+sampled peak power, gross J/attempt and J/exact answer, exact-match and
+governance metrics, coverage, temperature, and all individual repeats.
+Measurement includes inference, retrieval, embedding, and logging within
+each block, excludes process startup, weights loading, warm-up and baseline.
+CPU and GPU telemetry include other host activity. Keep machine quiet,
+same power settings and model versions; no game/browser/background jobs.
+No changes to frozen algorithms, labels, prompts, thresholds or metrics.
+No statistical population inference from three technical repeats.
+Historical synthetic corpus, no independent accuracy claim. No early
+stopping by result; errors/partial runs retained and excluded from a
+complete energy comparison. No new holdout tuning or execution.

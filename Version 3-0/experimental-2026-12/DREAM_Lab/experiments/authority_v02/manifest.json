@@ -1,0 +1,16 @@
+{
+  "id": "DREAM-A-authority-v0.2-20261228",
+  "files": {
+    "DEVELOPMENT_EVIDENCE.json": "1fe7d98368baf6a0add73460683eed93ab2217264f30b372c25352d8afd5e599",
+    "core_tests_local.txt": "c39fdacdc0519a5403c9ae15dbdd821f19e6dd830a7e621edeb880da2c2bab47",
+    "authority.py": "b7166433f6ffa7c60776e3d71f77ed8d815dfa1f53631faf104c0d7ef59776c2",
+    "adapter.py": "c9be72c2589001b1d185f231ed9075871caf12059ccf3bccb8de965343793b8a",
+    "PROTOCOL.md": "8df63c58111078818f87ea7091d5e786e6a1aa3f0860b89bdc1a5ce90cf2ac3b",
+    "tests_local.txt": "8d48159562e3515e94b55991b4cdf65add0e30a4511fdf14356905e9f6a13ee4",
+    "test_authority.py": "d8f7212d165f8f3778c13c02156ff15e1da5a3772e0ec665e30af490107d218b",
+    "run.py": "3b395918ac435c5aa05c05a90df3a99704c41b6e27e63de5d84df86e2b815860",
+    "../../authority_v02.sh": "77780f96fe53606a7a0d7009b3ec6cf9b615bbed8453d82b3a6140112402a10c",
+    "../../README_AUTORIDADE_V02.md": "4d61ef7136415a0266338c9f3db9cd2bc8f0f5c4a7395ab4ba2b32fccb804f2f",
+    "../authority/manifest.json": "8ea6594fa6cfc4818a9ed89c6303d8a70c7dfc97f4a6d495978da1a50946c29a"
+  }
+}

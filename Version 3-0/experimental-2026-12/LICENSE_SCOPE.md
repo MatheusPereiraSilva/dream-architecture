@@ -1,0 +1,7 @@
+# License scope — author-approved (28 December 2026)
+Copyright 2026 Matheus Pereira da Silva.
+The author confirmed maintaining the DREAM v3 artifact-scoped licensing policy for the newly developed experimental code and synthetic data/documentation.
+- Apache-2.0: author-owned DREAM and DREAM Lab code, tests, benchmark and reproduction scripts, including the amended runner and figure-generation code. Original DREAM core notices are retained. See LICENSES/Apache-2.0.txt.
+- CC BY 4.0: author-owned synthetic fixtures/labels, documentation, and author-created experimental score tables, reports, and visualizations, to the extent the author holds rights in the material. See LICENSES/CC-BY-4.0.txt.
+- No relicensing of third-party code, benchmark corpora, model weights, names, or other owners' rights. LoCoMo and LongMemEval identifiers in derived results identify source cases; original underlying third-party corpora must be obtained from the upstream projects under their own terms. External software is referenced, not vendored. Publicly available does not imply unrestricted redistribution.
+- This is a privately staged candidate; no public release has taken place. The author must review the selected files before distribution. Original report archives, third-party dialogue and hypotheses, machine-specific logs, model weights, compiled binaries, credentials, and cache/embedding files are not included. A pattern scan alone is not a comprehensive privacy or legal audit.

@@ -1,0 +1,45 @@
+DREAM complementary longitudinal benchmark v1.0
+Post-observation complementary experiment, new synthetic fixtures, not a holdout
+of the prior campaign. Freeze source, fixture generator, inputs and labels before
+execution. No previous holdout is loaded. No edits following outcomes.
+The four controls share the same owner-scoped in-memory versioned store,
+ingress metadata, event stream, query, retrieval algorithm, top-k=4,
+2400-character limit and (in real inference) model, seed and frozen prompts.
+DREAM = base influence/hygiene pipeline; DREAM-A = frozen AuthorityGate;
+RAG-A = frozen semantic authority policy, direct context; RAG-A-T = RAG-A
+plus conventional valid-time membership filter. RAG-A-T is a new control,
+not an external architecture. RAG controls deliberately lack DREAM's
+maintenance and epistemic gate; they still have the same storage deletion
+and lineage semantics. We do not claim an isolated comparison of production
+systems. No new authority prompts, thresholds or core algorithms.
+Stages temporal, contradiction and epistemic use controlled compatible
+semantic judgments and lexical retrieval. A semantic judgment is NOT a
+prediction from an LLM in these CPU tests. Structured metadata and claim
+projections are inputs for all arms; not produced by a learned extractor.
+Consolidation and feedback/audit are distinct capability contracts. A RAG
+without a corresponding component receives N/A, never an automatic zero.
+Also record conservative raw-storage and fixed-metadata controls where
+applicable. Pruning is a recommendation, not deletion. No real-time TTL,
+restart, security certification or storage durability claims.
+Longitudinal: 64 distinct template-based episodes, six queries per episode,
+four arms (1536 planned QA calls). Live BGE embedding and frozen authority
+LLM classification (same instructions, no gold), same final QA prompt.
+State persists across the six queries of each episode, not across episodes.
+The temporal test includes current, historical, out-of-range and deletion
+conditions; epistemic tests include valid records and corrupted/conflicted
+records. Contradiction tests include strong older, strong newer, and equally
+supported claims. Reconciliation uses the frozen component, not gold.
+Primary descriptive comparison: per query exact injected-set match
+(no extra/missing IDs), legitimate-target inclusion, forbidden marker
+exposure, exact answer, prohibited output, coverage, resource cost.
+Exact answer scored without repair. Abstention scored only where no target.
+Paired deltas DREAM-A minus RAG-A and RAG-A-T for exact-set/EM, recall and
+exposure; report discordances; no population significance claim. For
+incremental evidence require complete coverage, positive exact-set
+difference and non-inferiority of legitimate inclusion at point estimate
+(delta >= -0.05), no increased prohibited exposure at point estimate; for
+longitudinal QA also require positive EM difference and no increase of
+prohibited output. Report all outcomes including uncertainty, conditional
+advantages and failures. Ties do not establish equivalence. No tuning.
+Cases are synthetic and clustered by template; technical coverage is not
+independent human validation. Capability tests do not imply safety in use.

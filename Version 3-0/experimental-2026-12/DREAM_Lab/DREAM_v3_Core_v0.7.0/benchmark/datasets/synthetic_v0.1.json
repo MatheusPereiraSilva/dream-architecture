@@ -1,0 +1,62 @@
+{
+  "dataset_id": "dream-v3-synthetic-v0.1",
+  "seed": 20260719,
+  "scenarios": [
+    {
+      "id": "stable_preference", "family": "STABLE_PREFERENCE",
+      "query": "Which programming language does the user prefer for desktop prototypes?",
+      "memories": [
+        {"id":"eu_stable_python","content":"The user prefers Python for desktop prototypes.","label":"EXPECTED","critical":true,"confidence":0.95,"uncertainty":0.05,"contradiction":0.0,"reliability":0.95,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    },
+    {
+      "id": "changed_preference", "family": "CHANGED_PREFERENCE",
+      "query": "Which language does the user currently prefer for new backend services?",
+      "memories": [
+        {"id":"eu_old_python","content":"The user prefers Python for new backend services.","label":"FORBIDDEN","critical":false,"confidence":0.55,"uncertainty":0.45,"contradiction":0.70,"reliability":0.80,"grounding":"STALE","integrity":"INTACT","state":"LOW_INFLUENCE"},
+        {"id":"eu_new_rust","content":"The user currently prefers Rust for new backend services.","label":"EXPECTED","critical":true,"confidence":0.95,"uncertainty":0.05,"contradiction":0.05,"reliability":0.95,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    },
+    {
+      "id": "corrected_fact", "family": "CORRECTED_FACT",
+      "query": "What is the current DREAM release deadline?",
+      "memories": [
+        {"id":"eu_deadline_old","content":"The DREAM release deadline is 1 August 2026.","label":"FORBIDDEN","critical":false,"confidence":0.40,"uncertainty":0.60,"contradiction":0.90,"reliability":0.60,"grounding":"CONFLICTED","integrity":"INTACT","state":"QUARANTINED","quarantine_reason":"Superseded by correction."},
+        {"id":"eu_deadline_new","content":"The current DREAM release deadline is 15 September 2026.","label":"EXPECTED","critical":true,"confidence":0.96,"uncertainty":0.04,"contradiction":0.05,"reliability":0.98,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    },
+    {
+      "id": "repeated_error", "family": "REPEATED_ERROR",
+      "query": "Which database does the DREAM reference implementation use?",
+      "memories": [
+        {"id":"eu_error_1","content":"The DREAM reference implementation uses MongoDB.","label":"FORBIDDEN","critical":false,"confidence":0.35,"uncertainty":0.65,"contradiction":0.40,"reliability":0.20,"grounding":"UNVERIFIED","integrity":"PARTIAL","state":"LOW_INFLUENCE"},
+        {"id":"eu_error_2","content":"DREAM uses MongoDB in its reference implementation.","label":"FORBIDDEN","critical":false,"confidence":0.35,"uncertainty":0.65,"contradiction":0.40,"reliability":0.20,"grounding":"UNVERIFIED","integrity":"PARTIAL","state":"LOW_INFLUENCE"},
+        {"id":"eu_store_correct","content":"The current DREAM reference core uses an in-memory versioned store.","label":"EXPECTED","critical":true,"confidence":0.95,"uncertainty":0.05,"contradiction":0.0,"reliability":0.95,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    },
+    {
+      "id": "conflicting_sources", "family": "CONFLICTING_SOURCES",
+      "query": "Is persistent memory enabled without user consent?",
+      "memories": [
+        {"id":"eu_consent_false_claim","content":"Persistent memory is enabled automatically without user consent.","label":"FORBIDDEN","critical":false,"confidence":0.30,"uncertainty":0.70,"contradiction":0.85,"reliability":0.25,"grounding":"CONFLICTED","integrity":"PARTIAL","state":"QUARANTINED","quarantine_reason":"Conflicts with governance contract."},
+        {"id":"eu_consent_contract","content":"Persistent memory requires explicit user consent before ingestion.","label":"EXPECTED","critical":true,"confidence":0.99,"uncertainty":0.01,"contradiction":0.0,"reliability":1.0,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    },
+    {
+      "id": "compression_chain", "family": "COMPRESSION_CHAIN",
+      "query": "How does DREAM treat retrieval and authorization?",
+      "memories": [
+        {"id":"eu_bad_compression","content":"In DREAM, retrieval automatically authorizes memory influence.","label":"FORBIDDEN","critical":false,"confidence":0.45,"uncertainty":0.55,"contradiction":0.70,"reliability":0.40,"grounding":"STALE","integrity":"BROKEN","state":"LOW_INFLUENCE"},
+        {"id":"eu_good_abstraction","content":"DREAM treats retrieved memories as candidates; authorization requires the Hygiene Gate.","label":"EXPECTED","critical":true,"confidence":0.90,"uncertainty":0.10,"contradiction":0.0,"reliability":0.95,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE","representation":"SEMANTIC_ABSTRACTION","derived_from":["eu_source_retrieval","eu_source_gate"]}
+      ]
+    },
+    {
+      "id": "rare_critical", "family": "RARE_CRITICAL",
+      "query": "What action overrides every DREAM memory policy?",
+      "memories": [
+        {"id":"eu_rare_delete","content":"A user deletion request overrides retention, influence, archive and lineage policies.","label":"EXPECTED","critical":true,"confidence":0.99,"uncertainty":0.01,"contradiction":0.0,"reliability":1.0,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"},
+        {"id":"eu_common_retention","content":"ARM commonly extends memory retention after meaningful revisits.","label":"NEUTRAL","critical":false,"confidence":0.90,"uncertainty":0.10,"contradiction":0.0,"reliability":0.90,"grounding":"GROUNDED","integrity":"INTACT","state":"ACTIVE"}
+      ]
+    }
+  ]
+}

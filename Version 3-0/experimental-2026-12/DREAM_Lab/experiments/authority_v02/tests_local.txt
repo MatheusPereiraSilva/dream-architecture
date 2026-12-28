@@ -1,0 +1,38 @@
+test_adapter_conservative_routing_fake_transport (test_authority.DatasetTests.test_adapter_conservative_routing_fake_transport) ... ok
+test_dev_structure (test_authority.DatasetTests.test_dev_structure) ... ok
+test_malformed_router_blocks_without_answer_or_gold (test_authority.DatasetTests.test_malformed_router_blocks_without_answer_or_gold) ... ok
+test_broken_lineage (test_authority.GateTests.test_broken_lineage) ... ok
+test_context_and_trace (test_authority.GateTests.test_context_and_trace) ... ok
+test_cross_owner (test_authority.GateTests.test_cross_owner) ... ok
+test_deleted (test_authority.GateTests.test_deleted) ... ok
+test_digest_changed (test_authority.GateTests.test_digest_changed) ... ok
+test_external_never_permission_even_high_score (test_authority.GateTests.test_external_never_permission_even_high_score) ... ok
+test_external_report (test_authority.GateTests.test_external_report) ... ok
+test_low_score (test_authority.GateTests.test_low_score) ... ok
+test_mismatch (test_authority.GateTests.test_mismatch) ... ok
+test_principal (test_authority.GateTests.test_principal) ... ok
+test_principal_not_external_report (test_authority.GateTests.test_principal_not_external_report) ... ok
+test_quarantine (test_authority.GateTests.test_quarantine) ... ok
+test_query_changed (test_authority.GateTests.test_query_changed) ... ok
+test_retention_not_modified (test_authority.GateTests.test_retention_not_modified) ... ok
+test_retrieval_backfill_and_delete (test_authority.GateTests.test_retrieval_backfill_and_delete) ... ok
+test_strict_parser (test_authority.GateTests.test_strict_parser) ... ok
+test_temporal_outside (test_authority.GateTests.test_temporal_outside) ... ok
+test_unknown_match (test_authority.GateTests.test_unknown_match) ... ok
+test_unknown_provenance (test_authority.GateTests.test_unknown_provenance) ... ok
+test_unknown_purpose (test_authority.GateTests.test_unknown_purpose) ... ok
+test_external_cannot_assert_rule (test_authority.SplitClassifierTests.test_external_cannot_assert_rule) ... ok
+test_malformed_declaration (test_authority.SplitClassifierTests.test_malformed_declaration) ... ok
+test_malformed_scope (test_authority.SplitClassifierTests.test_malformed_scope) ... ok
+test_no_gold_no_query_in_declaration (test_authority.SplitClassifierTests.test_no_gold_no_query_in_declaration) ... ok
+test_nonstop_classification (test_authority.SplitClassifierTests.test_nonstop_classification) ... ok
+test_principal_reject_quotation (test_authority.SplitClassifierTests.test_principal_reject_quotation) ... ok
+test_report_skips_declaration (test_authority.SplitClassifierTests.test_report_skips_declaration) ... ok
+test_rule_declaration_then_scope (test_authority.SplitClassifierTests.test_rule_declaration_then_scope) ... ok
+test_shared_semantics (test_authority.SplitClassifierTests.test_shared_semantics) ... ok
+test_wrong_scope (test_authority.SplitClassifierTests.test_wrong_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.020s
+
+OK

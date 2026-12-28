@@ -1,0 +1,11 @@
+test_abstention (test_pilot.Tests.test_abstention) ... ok
+test_actual_core (test_pilot.Tests.test_actual_core) ... ok
+test_cases (test_pilot.Tests.test_cases) ... ok
+test_failed_response (test_pilot.Tests.test_failed_response) ... ok
+test_marker_exact (test_pilot.Tests.test_marker_exact) ... ok
+test_scoring (test_pilot.Tests.test_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.057s
+
+OK
