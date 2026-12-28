@@ -2,7 +2,7 @@
 
 This directory supplements the July 2026 published architecture; it does not replace it. The original v3 record is https://doi.org/10.5281/zenodo.21444883. The reference core is version 0.7.0, the Lab is 0.1.6, with experimental DREAM-A overlays v0.1–v0.3; v0.2 was selected for the amended reserved evaluation. These are research prototypes, not a production security or authorization service.
 
-The code is copied from the frozen experimental source without changing logic or internal manifests. The source-only GitHub mirror deliberately omits synthetic case files, selected historical evidence and benchmark selections pending the separately reviewed archival deposit. Original manifests consequently require these omitted files before full experiment checks can pass. Obtain the complete reproduction snapshot from the forthcoming Zenodo record; the original architecture DOI is not that new record. Do not substitute datasets or regenerate missing fixtures and claim exact historical reproduction.
+The code is copied from the frozen experimental source without changing logic or internal manifests. The source-only GitHub mirror deliberately omits synthetic case files, selected historical evidence and benchmark selections from this source-only mirror. Original manifests consequently require these omitted files before full experiment checks can pass. Obtain the complete reproduction snapshot from the separate Zenodo record: https://doi.org/10.5281/zenodo.25731549 (version 1.0.0). The original architecture DOI remains distinct. Do not substitute datasets or regenerate missing fixtures and claim exact historical reproduction.
 
 To inspect the reference core without external models:
 

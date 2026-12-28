@@ -14,7 +14,7 @@
 | LongMemEval-short-cleaned | Hugging Face xiaowu0162/longmemeval-cleaned revision 98d7416c24c778c2fee6e6f3006e7a073259d48f; evaluator 9e0b455f4ef0e2ab8f2e582289761153549043fc | d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442 |
 | Native comparators | mem0ai 2.2.1, graphiti-core 0.31.2; Kuzu 0.11.3; Qdrant client 1.20.1 | Original requirements and reference environment included |
 
-Original DREAM v3.0 research record (author-confirmed DOI): https://doi.org/10.5281/zenodo.21444883. The DOI refers to the pre-existing research record, not to this reproduction candidate.
+Original DREAM v3.0 research record (author-confirmed DOI): https://doi.org/10.5281/zenodo.21444883. The experimental reproduction artifact, version 1.0.0, has the separate DOI https://doi.org/10.5281/zenodo.25731549.
 
 Sources: https://github.com/MatheusPereiraSilva/dream-architecture; https://github.com/ggml-org/llama.cpp; https://github.com/LVenum/SAFE-Mem; https://github.com/snap-research/locomo; https://github.com/xiaowu0162/LongMemEval; https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned; https://huggingface.co/CompendiumLabs/bge-small-en-v1.5-gguf. Original corpora and upstream software are not redistributed. The LongMemEval code repository advertises MIT; do not presume all underlying dialogue data share that license. Obtain model weights from the original publisher/provider and verify the exact digests and applicable usage conditions. This is a reference snapshot, not a fully self-contained binary image.
 
